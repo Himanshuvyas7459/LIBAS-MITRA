@@ -1,0 +1,29 @@
+{
+  "name": "libas-mitra",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "server": "node server/server.js",
+    "client": "cd client && npm run dev",
+    "build": "npm install && cd client && npm install --legacy-peer-deps && npm run build",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "prod" : "npm run server"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.9.0",
+    "color": "^5.0.3",
+    "colors": "^1.4.0",
+    "concurrently": "^9.2.1",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.4",
+    "multer": "^2.0.2",
+    "replicate": "^1.4.0"
+  }
+}
