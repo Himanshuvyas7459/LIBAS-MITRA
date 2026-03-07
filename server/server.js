@@ -29,11 +29,6 @@ connectDB()
 app.use(express.json())
 app.use(express.urlencoded())
 
-// app.get("/",(req,res)=>{
-//     res.json({
-//         message : "WELCOME TO LIBAS MITRA API 1.0"
-//     })
-// })
 
 // Auth Routes 
 app.use("/api/auth" , authRoutes)
